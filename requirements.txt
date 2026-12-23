@@ -1,0 +1,10 @@
+cat <<'EOF' > ~/Desktop/smartwater/requirements.txt
+fastapi
+uvicorn[standard]
+requests
+python-dotenv
+numpy
+pandas
+scikit-learn
+joblib
+EOF

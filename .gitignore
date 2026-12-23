@@ -1,0 +1,14 @@
+cat <<'EOF' > .gitignore
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.local
+EOF
+
+git init
+git add .
+git commit -m "Clean requirements and prepare Render deploy"
+git branch -M main
+git remote add origin https://github.com/pihu4120/smartwater-backend.git
+git push -u origin main
